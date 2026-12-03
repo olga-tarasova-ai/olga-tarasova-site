@@ -71,7 +71,8 @@
           "caption_ua": "Лежачи · Повний зріст",
           "caption_en": "Lying · Full Length"
         }
-      ]
+      ],
+      "order": 7
     },
     {
       "id": "case-23",
@@ -103,7 +104,8 @@
           "image": "images/uploads/16.webp"
         }
       ],
-      "cover": "images/uploads/12.webp"
+      "cover": "images/uploads/12.webp",
+      "order": 8
     },
     {
       "id": "case-24",
@@ -133,7 +135,8 @@
           "caption_ua": "Мереживний комплект · AI-відео",
           "caption_en": "Lace Set · AI Video"
         }
-      ]
+      ],
+      "order": 9
     },
     {
       "id": "case-25",
@@ -164,7 +167,8 @@
           "caption_en": "KENZO L'EAU PURE · AI Video"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 5
     },
     {
       "id": "case-26",
@@ -195,7 +199,8 @@
           "caption_en": "MIYA MAITE Oil · AI Video"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 7
     },
     {
       "id": "case-27",
@@ -226,7 +231,8 @@
           "caption_en": "Acqua di Gioia · AI Video"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 6
     },
     {
       "id": "case-28",
@@ -256,7 +262,8 @@
           "caption_ua": "Кіт і господиня · 3D-анімація",
           "caption_en": "Cat & Owner · 3D Animation"
         }
-      ]
+      ],
+      "order": 11
     },
     {
       "id": "case-29",
@@ -287,7 +294,8 @@
           "caption_en": "TommyLife · 3D Animation"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 10
     },
     {
       "id": "case-30",
@@ -331,7 +339,8 @@
           "image": "images/uploads/kizko-night-06.webp"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 4
     },
     {
       "id": "case-31",
@@ -371,7 +380,8 @@
           "image": "images/uploads/kizko-paris-03.webp"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 3
     },
     {
       "id": "case-32",
@@ -431,7 +441,8 @@
           "image": "images/uploads/kizko-studio-08.webp"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 2
     },
     {
       "id": "case-33",
@@ -476,7 +487,8 @@
           "video": "images/uploads/red-studio-video.mp4",
           "poster": "images/uploads/red-studio-video-poster.jpg"
         }
-      ]
+      ],
+      "order": 6
     },
     {
       "id": "case-34",
@@ -533,7 +545,8 @@
         {
           "image": "images/uploads/red-suite-04.webp"
         }
-      ]
+      ],
+      "order": 5
     },
     {
       "id": "case-35",
@@ -567,7 +580,8 @@
           "caption_en": "Book trailer · with sound"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 4
     },
     {
       "id": "case-36",
@@ -600,7 +614,8 @@
           "caption_ua": "Повна версія · зі звуком",
           "caption_en": "Full version · with sound"
         }
-      ]
+      ],
+      "order": 12
     },
     {
       "id": "case-37",
@@ -660,7 +675,8 @@
           "caption_ua": "Відео · зі звуком",
           "caption_en": "Video · with sound"
         }
-      ]
+      ],
+      "order": 1
     },
     {
       "id": "case-38",
@@ -703,7 +719,8 @@
         {
           "image": "images/uploads/ring-06.webp"
         }
-      ]
+      ],
+      "order": 1
     },
     {
       "id": "case-39",
@@ -737,7 +754,8 @@
           "caption_en": "Video · with sound"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 3
     },
     {
       "id": "case-40",
@@ -771,7 +789,8 @@
           "caption_en": "Video · with sound"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 1
     },
     {
       "id": "case-41",
@@ -805,7 +824,8 @@
           "caption_en": "Video · with sound"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 2
     },
     {
       "id": "case-42",
@@ -839,7 +859,8 @@
           "caption_en": "Video · with sound"
         }
       ],
-      "independent_concept": true
+      "independent_concept": true,
+      "order": 8
     }
   ]
 }
