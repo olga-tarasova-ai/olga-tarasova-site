@@ -601,6 +601,109 @@
           "caption_en": "Full version · with sound"
         }
       ]
+    },
+    {
+      "id": "case-37",
+      "category": "fashion",
+      "aspect": "9/16",
+      "columns": "5",
+      "title": {
+        "ua": "Red Rose Lace — Studio Series",
+        "en": "Red Rose Lace — Studio Series"
+      },
+      "task": {
+        "ua": "Показати червоний комплект із трояндовою вишивкою в темній студії так, щоб читалися кожна деталь мережива, відтінок тканини та силует на тілі.",
+        "en": "Show the red set with rose embroidery in a dark studio so that every lace detail, the shade of the fabric and the silhouette on the body read clearly."
+      },
+      "concept": {
+        "ua": "Чорний фон і глянцева підлога з м'якими відблисками, стримане направлене світло: уся увага на червоному кольорі, вишивці-трояндах і лініях тіла. Серія іде від повного зросту й поз на підлозі до спини та крупного плану чашки, а відео додає рух і погляд на майданчик.",
+        "en": "A black backdrop and a glossy floor with soft reflections, restrained directional light: all the attention on the red colour, the embroidered roses and the lines of the body. The series moves from full length and poses on the floor to the back and a close-up of the cup, while the video adds movement and a look at the set."
+      },
+      "deliverables": {
+        "ua": "9 зображень + 1 відео · студійна серія",
+        "en": "9 images + 1 video · studio series"
+      },
+      "cover": "images/uploads/red-rose-cover.webp",
+      "gallery": [
+        {
+          "image": "images/uploads/red-rose-01.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-02.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-03.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-04.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-05.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-06.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-07.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-08.webp"
+        },
+        {
+          "image": "images/uploads/red-rose-09.webp"
+        },
+        {
+          "media": "video",
+          "video": "images/uploads/red-rose-video.mp4",
+          "poster": "images/uploads/red-rose-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ]
+    },
+    {
+      "id": "case-38",
+      "category": "beauty",
+      "aspect": "3/4",
+      "columns": "3",
+      "title": {
+        "ua": "Каблучка — Jewelry Campaign",
+        "en": "Ring — Jewelry Campaign"
+      },
+      "task": {
+        "ua": "Показати каблучку з відкритим прямокутним силуетом і доріжкою каменів у живих ситуаціях: не як предмет на фоні, а як частину образу.",
+        "en": "Show the ring with its open rectangular silhouette and a line of stones in living situations: not as an object on a backdrop, but as part of the look."
+      },
+      "concept": {
+        "ua": "Чорне плаття, чорні колготки й сталевий келих на світлому тлі: графічний чорно-білий контраст підкреслює чисту форму каблучки. Від крупних планів руки до портретів і кадру з парою — прикраса завжди залишається в центрі уваги.",
+        "en": "A black dress, black tights and a steel glass on a light background: a graphic black-and-white contrast underlines the clean shape of the ring. From close-ups of the hand to portraits and a shot with a couple, the jewel always stays the focus."
+      },
+      "deliverables": {
+        "ua": "6 зображень · jewelry campaign",
+        "en": "6 images · jewelry campaign"
+      },
+      "cover": "images/uploads/ring-01.webp",
+      "gallery": [
+        {
+          "image": "images/uploads/ring-01.webp"
+        },
+        {
+          "image": "images/uploads/ring-02.webp"
+        },
+        {
+          "image": "images/uploads/ring-03.webp"
+        },
+        {
+          "image": "images/uploads/ring-04.webp"
+        },
+        {
+          "image": "images/uploads/ring-05.webp"
+        },
+        {
+          "image": "images/uploads/ring-06.webp"
+        }
+      ]
     }
   ]
 }
