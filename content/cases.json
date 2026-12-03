@@ -704,6 +704,142 @@
           "image": "images/uploads/ring-06.webp"
         }
       ]
+    },
+    {
+      "id": "case-39",
+      "category": "motion",
+      "aspect": "9/16",
+      "columns": "3",
+      "title": {
+        "ua": "BLACK SAND — Atmospheric Film",
+        "en": "BLACK SAND — Atmospheric Film"
+      },
+      "task": {
+        "ua": "Створити короткий атмосферний відеоролик для бренду BLACK SAND, що передає настрій темного узбережжя.",
+        "en": "Create a short atmospheric film for BLACK SAND that conveys the mood of a dark shoreline."
+      },
+      "concept": {
+        "ua": "Чорний пісок, хвилі з білою піною та самотній білий стілець у воді. Мінімалістичний кадр, стриманий шрифт із розрядкою і звук прибою створюють відчуття спокою та преміальної тиші.",
+        "en": "Black sand, waves with white foam and a lone white chair in the water. A minimal frame, restrained spaced lettering and the sound of the surf create a feeling of calm, premium stillness."
+      },
+      "deliverables": {
+        "ua": "1 відео · 24 с · зі звуком",
+        "en": "1 video · 24 s · with sound"
+      },
+      "cover": "images/uploads/black-sand-video-poster.jpg",
+      "gallery": [
+        {
+          "media": "video",
+          "video": "images/uploads/black-sand-video.mp4",
+          "poster": "images/uploads/black-sand-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ],
+      "independent_concept": true
+    },
+    {
+      "id": "case-40",
+      "category": "motion",
+      "aspect": "9/16",
+      "columns": "3",
+      "title": {
+        "ua": "GUZEMA — Winter Paris Gift",
+        "en": "GUZEMA — Winter Paris Gift"
+      },
+      "task": {
+        "ua": "Створити різдвяний рекламний ролик для бренду GUZEMA, у якому подарунок стає головним героєм історії.",
+        "en": "Create a winter holiday ad for GUZEMA in which the gift becomes the hero of the story."
+      },
+      "concept": {
+        "ua": "Засніжена паризька вулиця в годину заходу, вітрини з теплим світлом і руда білочка, що знайшла білу подарункову коробку з логотипом бренду. Тепла історія замість прямої реклами.",
+        "en": "A snowy Paris street at sunset, shop windows glowing warmly and a red squirrel that has found a white gift box with the brand logo. A warm story instead of a direct ad."
+      },
+      "deliverables": {
+        "ua": "1 відео · 14 с · формат 9:16 · зі звуком",
+        "en": "1 video · 14 s · 9:16 · with sound"
+      },
+      "cover": "images/uploads/guzema-video-poster.jpg",
+      "gallery": [
+        {
+          "media": "video",
+          "video": "images/uploads/guzema-video.mp4",
+          "poster": "images/uploads/guzema-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ],
+      "independent_concept": true
+    },
+    {
+      "id": "case-41",
+      "category": "motion",
+      "aspect": "9/16",
+      "columns": "3",
+      "title": {
+        "ua": "KACHOROVSKA — Game Trailer",
+        "en": "KACHOROVSKA — Game Trailer"
+      },
+      "task": {
+        "ua": "Показати бренд сумок KACHOROVSKA у несподіваному форматі — як локацію відеогри в естетиці відкритого світу.",
+        "en": "Show the KACHOROVSKA handbag brand in an unexpected format — as a location in an open-world video game."
+      },
+      "concept": {
+        "ua": "Вечірня вітрина бутика, героїня виходить зі спорткара, на екрані — ігровий інтерфейс: мінікарта, лічильник грошей, рівень розшуку. Бренд стає частиною віртуального міста.",
+        "en": "An evening boutique window, the heroine stepping out of a sports car and a game interface on screen: minimap, cash counter, wanted level. The brand becomes part of a virtual city."
+      },
+      "deliverables": {
+        "ua": "1 відео · 15 с · ігрова естетика · зі звуком",
+        "en": "1 video · 15 s · game aesthetic · with sound"
+      },
+      "cover": "images/uploads/kachorovska-video-poster.jpg",
+      "gallery": [
+        {
+          "media": "video",
+          "video": "images/uploads/kachorovska-video.mp4",
+          "poster": "images/uploads/kachorovska-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ],
+      "independent_concept": true
+    },
+    {
+      "id": "case-42",
+      "category": "motion",
+      "aspect": "9/16",
+      "columns": "3",
+      "title": {
+        "ua": "KIZKO FURS — Hearts Motion",
+        "en": "KIZKO FURS — Hearts Motion"
+      },
+      "task": {
+        "ua": "Оживити образ із джинсовими куртками KIZKO FURS із червоними хутряними деталями та аплікаціями-серцями.",
+        "en": "Bring to life a look with KIZKO FURS denim jackets with red fur trim and heart appliqués."
+      },
+      "concept": {
+        "ua": "Дві моделі на темному фоні: чорний денім, червоне хутро і серця на спині та кишенях. Короткий рух підкреслює фактуру хутра й посадку курток.",
+        "en": "Two models against a dark backdrop: black denim, red fur and hearts on the back and pockets. Subtle movement emphasises the fur texture and the fit of the jackets."
+      },
+      "deliverables": {
+        "ua": "1 відео · 6 с · зі звуком",
+        "en": "1 video · 6 s · with sound"
+      },
+      "cover": "images/uploads/kizko-hearts-video-poster.jpg",
+      "gallery": [
+        {
+          "media": "video",
+          "video": "images/uploads/kizko-hearts-video.mp4",
+          "poster": "images/uploads/kizko-hearts-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ],
+      "independent_concept": true
     }
   ]
 }
