@@ -1887,10 +1887,10 @@ window.__DEM = {};
       const card = document.createElement('div');
       card.className = 'cover-card';
       card.dataset.case = item.id;
-      card.dataset.category = item.category;
+      card.dataset.category = item.category; card.dataset.order = item.order || 1000;
       card.innerHTML = `<img alt="${escAttr(titleUa)}" src="${escAttr(cover)}" loading="lazy" decoding="async">
         <div class="cover-overlay">
-          <div class="cover-n" data-ua="Кейс ${n}" data-en="Case ${n}">Кейс ${n}</div>
+          <div class="cover-n" data-ua="Кейс" data-en="Case">Кейс</div>
           <div class="cover-title" data-ua="${escAttr(titleUa)}" data-en="${escAttr(titleEn)}">${escHtml(titleUa)}</div>
           <div class="cover-view"><span data-ua="Переглянути" data-en="View case">Переглянути</span><span>→</span></div>
         </div>`;
@@ -1947,7 +1947,7 @@ window.__DEM = {};
       modalBlock.id = item.id;
       modalBlock.innerHTML = `<div class="case-head">
           <div>
-            <div class="case-n" data-ua="Кейс ${n}" data-en="Case ${n}">Кейс ${n}</div>
+            <div class="case-n" data-ua="Кейс" data-en="Case">Кейс</div>
             <h3 data-ua="${escAttr(titleUa)}" data-en="${escAttr(titleEn)}">${escHtml(titleUa)}</h3>
             ${aiConceptLabel(item)}
           </div>
@@ -1987,7 +1987,7 @@ window.__DEM = {};
       const card = document.createElement('div');
       card.className = 'cover-card';
       card.dataset.case = item.id;
-      card.dataset.category = item.category;
+      card.dataset.category = item.category; card.dataset.order = item.order || 1000;
       card.innerHTML = `<img src="${escAttr(item.cover)}" alt="${escAttr(titleUa)}" loading="lazy" decoding="async">
         <div class="cover-overlay">
           <div class="cover-n" data-ua="Кейс" data-en="Case">Кейс</div>
@@ -2058,7 +2058,12 @@ window.__DEM = {};
     .then(() => fetch('content/cases.json', {cache:'no-store'}))
     .then(r => r.ok ? r.json() : null)
     .catch(() => null)
-    .then(data => renderCmsCases(data && data.cases));
+    .then(data => renderCmsCases(data && data.cases))
+    .then(() => {
+      const g = document.getElementById('filteredCoverGrid');
+      if (!g) return;
+      [...g.children].map((el, i) => [el, i]).sort((a, b) => ((+a[0].dataset.order || 1000) - (+b[0].dataset.order || 1000)) || (a[1] - b[1])).forEach(([el]) => g.appendChild(el));
+    });
 </script>
 
 <script>
