@@ -72,7 +72,7 @@
           "caption_en": "Lying · Full Length"
         }
       ],
-      "order": 7
+      "order": 9
     },
     {
       "id": "case-23",
@@ -105,7 +105,7 @@
         }
       ],
       "cover": "images/uploads/12.webp",
-      "order": 8
+      "order": 10
     },
     {
       "id": "case-24",
@@ -340,7 +340,7 @@
         }
       ],
       "independent_concept": true,
-      "order": 4
+      "order": 6
     },
     {
       "id": "case-31",
@@ -381,7 +381,7 @@
         }
       ],
       "independent_concept": true,
-      "order": 3
+      "order": 5
     },
     {
       "id": "case-32",
@@ -442,7 +442,7 @@
         }
       ],
       "independent_concept": true,
-      "order": 2
+      "order": 4
     },
     {
       "id": "case-33",
@@ -488,7 +488,7 @@
           "poster": "images/uploads/red-studio-video-poster.jpg"
         }
       ],
-      "order": 6
+      "order": 8
     },
     {
       "id": "case-34",
@@ -546,7 +546,7 @@
           "image": "images/uploads/red-suite-04.webp"
         }
       ],
-      "order": 5
+      "order": 7
     },
     {
       "id": "case-35",
@@ -676,7 +676,7 @@
           "caption_en": "Video · with sound"
         }
       ],
-      "order": 1
+      "order": 3
     },
     {
       "id": "case-38",
@@ -861,6 +861,111 @@
       ],
       "independent_concept": true,
       "order": 8
+    },
+    {
+      "id": "case-43",
+      "category": "fashion",
+      "aspect": "3/4",
+      "columns": "3",
+      "title": {
+        "ua": "Burgundy Lace — Train Carriage Series",
+        "en": "Burgundy Lace — Train Carriage Series"
+      },
+      "task": {
+        "ua": "Показати бордовий мереживний комплект у розкішному вагоні нічного потяга так, щоб читалися фактура мережива, відтінок тканини і живі емоції моделі.",
+        "en": "Show the burgundy lace set in a luxurious night-train carriage so that the lace texture, the shade of the fabric and the model's natural emotions read clearly."
+      },
+      "concept": {
+        "ua": "Дерев'яні панелі, латунь вікон, тепле світло бра й кремовий оксамит дивана: атмосфера нічної подорожі та кінематографічна, трохи плівкова картинка. Серія іде від поз на дивані й портрета до вікна, спини, перлів, крісла та макро мережива, а відео додає сміх і рух у вагоні.",
+        "en": "Wooden panelling, brass window frames, the warm glow of wall lamps and cream velvet seating: the mood of a night journey with a cinematic, slightly filmic look. The series moves from poses on the sofa and a portrait to the window, the back view, pearls, the armchair and a macro of the lace, while the video adds laughter and movement in the carriage."
+      },
+      "deliverables": {
+        "ua": "8 зображень + 1 відео · серія у вагоні",
+        "en": "8 images + 1 video · train carriage series"
+      },
+      "cover": "images/uploads/burgundy-train-01.webp",
+      "gallery": [
+        {
+          "image": "images/uploads/burgundy-train-01.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-02.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-03.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-04.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-05.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-06.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-07.webp"
+        },
+        {
+          "image": "images/uploads/burgundy-train-08.webp"
+        },
+        {
+          "media": "video",
+          "video": "images/uploads/burgundy-train-video.mp4",
+          "poster": "images/uploads/burgundy-train-video-poster.jpg",
+          "sound": true,
+          "caption_ua": "Відео · зі звуком",
+          "caption_en": "Video · with sound"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": "case-44",
+      "category": "fashion",
+      "aspect": "3/4",
+      "columns": "3",
+      "title": {
+        "ua": "Black Evening Dress — Private Club Series",
+        "en": "Black Evening Dress — Private Club Series"
+      },
+      "task": {
+        "ua": "Показати чорну вечірню сукню-корсет у класичному приватному клубі так, щоб читалися крій, посадка та силует у русі й у деталях.",
+        "en": "Show the black corset-style evening dress in a classic private club so that the cut, the fit and the silhouette read clearly, both in movement and in detail."
+      },
+      "concept": {
+        "ua": "Темне дерево, латунь, зелене сукно більярдного столу й тепле світло бра: стриманий розкіш і кіношна атмосфера. Серія іде від повного зросту біля більярда до бару, карткового столу й дверей, а завершується крупним планом корсетного верху.",
+        "en": "Dark wood, brass, the green cloth of a billiard table and the warm glow of wall lamps: restrained luxury and a cinematic mood. The series moves from a full-length pose by the billiard table to the bar, the card table and the doors, and ends with a close-up of the corset bodice."
+      },
+      "deliverables": {
+        "ua": "7 зображень · серія в клубі",
+        "en": "7 images · club series"
+      },
+      "cover": "images/uploads/black-dress-01.webp",
+      "gallery": [
+        {
+          "image": "images/uploads/black-dress-01.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-02.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-03.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-04.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-05.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-06.webp"
+        },
+        {
+          "image": "images/uploads/black-dress-07.webp"
+        }
+      ],
+      "order": 2
     }
   ]
 }
